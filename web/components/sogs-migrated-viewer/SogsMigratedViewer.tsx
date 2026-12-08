@@ -415,7 +415,7 @@ export default function SogsMigratedViewer() {
         />
       </div>
 
-      {/* Canyon-Vista: top-right editor toggles (HansenHomeAI/Canyon-Vista index.html) */}
+      {/* Canyon-Vista: top-right editor toggles (Canyon-Vista repo index.html) */}
       <div className="editor-toggles-wrap" id="editorTogglesWrap">
         <div className="animation-editor-toggle-wrap">
           <button

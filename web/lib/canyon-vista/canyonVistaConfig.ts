@@ -1,5 +1,5 @@
 /**
- * Canyon-Vista viewer defaults (ported from HansenHomeAI/Canyon-Vista index.html).
+ * Canyon-Vista viewer defaults (ported from the Canyon-Vista repo index.html).
  * SOGS splat framing uses SOGS_DEFAULT_SCENE; camera tours use coordinates from the original Luma build.
  */
 import type { PathCheckpoint, V3 } from "./types";

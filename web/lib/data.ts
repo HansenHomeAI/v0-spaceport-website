@@ -21,7 +21,7 @@ export const PROPERTIES: Property[] = [
     title: 'Deer Knoll',
     location: 'Utah',
     imageSrc: '/assets/SpaceportIcons/SpcprtLarge.png', // Placeholder
-    link: 'https://hansenhomeai.github.io/WebbyDeerKnoll/',
+    link: 'https://hansentour.com/webby-deer-knoll/',
   },
   {
     id: 'forest-creek',

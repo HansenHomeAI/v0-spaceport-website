@@ -1,13 +1,15 @@
 /**
- * Canyon-Vista overlay data (HansenHomeAI/Canyon-Vista). Images load from the upstream repo.
+ * Canyon-Vista overlay data (ported from the Canyon-Vista repo). The tap-dot photos are
+ * self-hosted under web/public/canyon-vista/ (byte-identical copies) so they do not depend on
+ * the GitHub account name.
  */
 import type { V3 } from "./types";
 
-export const CANYON_VISTA_REMOTE_BASE = "https://raw.githubusercontent.com/HansenHomeAI/Canyon-Vista/main";
+export const CANYON_VISTA_ASSET_BASE = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/canyon-vista`;
 
 export function canyonAssetUrl(relativePath: string): string {
   const p = relativePath.startsWith("/") ? relativePath.slice(1) : relativePath;
-  return `${CANYON_VISTA_REMOTE_BASE}/${p}`;
+  return `${CANYON_VISTA_ASSET_BASE}/${p}`;
 }
 
 export type TapDotConfig = {

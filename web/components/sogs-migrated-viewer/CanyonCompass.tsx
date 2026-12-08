@@ -1,7 +1,7 @@
 "use client";
 
 const COMPASS_OUTLINE =
-  "https://raw.githubusercontent.com/HansenHomeAI/FigmaSVGButtons/main/NorthOutline.svg";
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/shared-icons/FigmaSVGButtons/NorthOutline.svg`;
 
 type Props = {
   rotationDeg: number;

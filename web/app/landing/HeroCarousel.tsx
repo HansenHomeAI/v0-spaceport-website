@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 // Default landing page state
-const DEFAULT_IFRAME = "https://hansenhomeai.github.io/WebbyDeerKnoll/";
+const DEFAULT_IFRAME = "https://hansentour.com/webby-deer-knoll/";
 const DEFAULT_SUBTITLE = "Create life-like 3D tours with your drone.";
 const TIP_TEXT = "Tip: Pinch to zoom";
 
@@ -11,8 +11,8 @@ const TIP_TEXT = "Tip: Pinch to zoom";
 const EXAMPLES = [
   {
     title: "Deer Knoll, Utah",
-    src: "https://hansenhomeai.github.io/WebbyDeerKnoll/",
-    originalLink: "https://hansenhomeai.github.io/WebbyDeerKnoll/"
+    src: "https://hansentour.com/webby-deer-knoll/",
+    originalLink: "https://hansentour.com/webby-deer-knoll/"
   },
   {
     title: "Forest Creek, Utah",
